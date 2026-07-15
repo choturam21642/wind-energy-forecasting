@@ -1,0 +1,15 @@
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python / Backend caches and environments
+__pycache__/
+*.pyc
+venv/
+env/
+backend/env/
+backend/venv/
+
+# OS specific files
+.DS_Store
+Thumbs.db
