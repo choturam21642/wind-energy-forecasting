@@ -52,15 +52,7 @@ The underlying deep learning model was trained across a diverse 5-location regio
 git clone [https://github.com/YOUR_USERNAME/wind-forecaster.git](https://github.com/YOUR_USERNAME/wind-forecaster.git)
 cd wind-forecaster
 
-
-
-
-
-
-
-
-
-2. Setup the Backend
+### 2. Setup the Backend
 Navigate to the backend directory:
 
 Bash
@@ -83,7 +75,7 @@ Start the FastAPI development server:
 
 Bash
 uvicorn main:app --reload
-3. Setup the Frontend
+### 3. Setup the Frontend
 Open a new terminal window and navigate to the frontend directory:
 
 Bash
