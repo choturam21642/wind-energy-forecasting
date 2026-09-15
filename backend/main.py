@@ -145,8 +145,8 @@ async def get_forecast(payload: ForecastRequest):
         
     return {
         "metrics": {
-            "r2_score": 0.8431,  
-            "mae": 12.45        
+            "r2_score": 0.8817,  # Reflected true notebook training score
+            "mae": 71.87        # Reflected power output MAE (kW)
         },
         "forecast": output_payload
     }
