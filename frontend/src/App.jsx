@@ -59,7 +59,7 @@ const fetchForecast = async () => {
   setLoading(true);
   setError(null);
   try {
-    const response = await axios.post('http://127.0.0.1:8000/api/forecast', {
+    const response = await axios.post('https://wind-energy-forecasting.onrender.com/api/forecast', {
       latitude: parseFloat(lat),
       longitude: parseFloat(lng),
     });
